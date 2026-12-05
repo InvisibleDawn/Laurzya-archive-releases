@@ -1,6 +1,14 @@
 {
-  "version": "/tmp/notes.json",
-  "notes": "SXM Archive /tmp/notes.json",
-  "pub_date": "2026-12-05T11:41:28.990Z",
-  "platforms": {}
+  "version": "4.0.0",
+  "notes": "### Nouveautés\n- SXM Archive devient Laurzya Archive : nouveau nom, nouveau logo, style Laurzya Mail\n- L'application parle français, anglais et espagnol : boutons FR / EN / ES en haut à droite\n- Au premier lancement, la langue de l'ordinateur est choisie automatiquement\n- Mises à jour intégrées : l'application te prévient et s'installe en un clic",
+  "notes_en": "### What's new\n- SXM Archive becomes Laurzya Archive: new name, new logo, Laurzya Mail style\n- The app speaks French, English and Spanish: FR / EN / ES buttons at the top right\n- On first launch, the computer's language is picked automatically\n- Built-in updates: the app tells you and installs in one click",
+  "notes_es": "### Novedades\n- SXM Archive pasa a llamarse Laurzya Archive: nuevo nombre, nuevo logo, estilo Laurzya Mail\n- La aplicación habla francés, inglés y español: botones FR / EN / ES arriba a la derecha\n- En el primer inicio, se elige automáticamente el idioma del ordenador\n- Actualizaciones integradas: la aplicación te avisa y se instala con un clic",
+  "deb": {
+    "file": "4.0.0/laurzya-archive_4.0.0_amd64.deb",
+    "sha256": "7b3f00ea4174be2052d7d38bf8134a7e0270ea05818559835713836f23d6fca6"
+  },
+  "rpm": {
+    "file": "4.0.0/laurzya-archive-4.0.0-1.x86_64.rpm",
+    "sha256": "7eafc0b85120dd5d1d7a4616f7fd576a581d784e9772ad577c6db614ee2e1c8c"
+  }
 }
