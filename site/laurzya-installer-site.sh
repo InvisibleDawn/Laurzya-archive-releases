@@ -11,7 +11,7 @@ get() { echo "-> $2"; wget -q --show-progress -O "$TMP/$2" "$1"; }
 mkdir -p "$WEB" "$T"
 
 echo "== 1/4 Site"
-get "$B/Laurzya-archive-releases/$R/site/laurzya-site-20261207-c.tar.gz" site.tar.gz
+get "$B/Laurzya-archive-releases/$R/site/laurzya-site-20261207-d.tar.gz" site.tar.gz
 tar xzf "$TMP/site.tar.gz" -C "$WEB" --strip-components=1
 
 echo "== 2/4 Fichiers Debian (.deb)"
