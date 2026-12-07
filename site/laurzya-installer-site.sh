@@ -37,6 +37,7 @@ for f in "$TMP"/laurzya-*; do
   mv -f "$f" "$T/$(basename "$f")"
 done
 rm -rf "$WEB/windows"
+rm -f "$T"/laurzya-pdf_*
 chown -R root:root "$WEB"
 chmod -R u=rwX,go=rX "$WEB"
 echo
