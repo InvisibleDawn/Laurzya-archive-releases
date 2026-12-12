@@ -3,7 +3,7 @@
 import json, os, re, struct, subprocess
 WEB = "/var/www/laurzya"
 T = WEB + "/telechargements"
-APPS = ["mail", "remote", "capture", "archive", "boot", "rootcheck"]
+APPS = ["mail", "remote", "capture", "archive", "boot", "rootcheck", "drive"]
 
 def deb(p):
     try:
