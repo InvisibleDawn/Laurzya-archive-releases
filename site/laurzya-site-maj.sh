@@ -89,7 +89,7 @@ echo "-- Fichiers a telecharger (un fichier absent = bouton cache automatiquemen
 for f in $(grep -oh 'telechargements/laurzya-[A-Za-z0-9._-]*' "$WEB"/*.html | sort -u); do
   if [ -s "$WEB/$f" ]; then echo "OK      $f"; else echo "ABSENT  $f  (bouton cache)"; fi
 done
-if grep -qil 'github.com' "$WEB"/*.html; then echo "PROBLEME : lien GitHub trouve dans le site"; OK=0; else echo "OK      aucun lien GitHub"; fi
+if grep -qilF 'github.com' "$WEB"/*.html; then echo "PROBLEME : lien GitHub trouve dans le site"; OK=0; else echo "OK      aucun lien GitHub"; fi
 if grep -qiE 'laurent|invisible_dawn|laurzeya' "$WEB"/*.html "$WEB"/js/site.js; then echo "PROBLEME : nom personnel trouve dans le site"; OK=0; else echo "OK      aucun nom personnel dans le texte du site"; fi
 API=$(curl -s --resolve forum.laurzya.com:443:127.0.0.1 https://forum.laurzya.com/api || true)
 echo "$API" | grep -q '"allowSignUp":false' && echo "OK      forum : inscriptions fermees" || { echo "PROBLEME forum : inscriptions pas fermees ?"; OK=0; }
