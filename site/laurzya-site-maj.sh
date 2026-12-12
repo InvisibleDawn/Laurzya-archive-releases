@@ -34,7 +34,7 @@ tar czf "$SAV" -C /var/www --exclude=laurzya/telechargements --exclude=laurzya/w
 echo "Sauvegarde : $SAV"
 
 echo "== 2/5 Nouvelle version du site"
-wget -q --show-progress -O "$TMP/site.tar.gz" "$B/laurzya-site-20261212.tar.gz"
+wget -q --show-progress -O "$TMP/site.tar.gz" "$B/laurzya-site-20261212b.tar.gz"
 tar tzf "$TMP/site.tar.gz" >/dev/null
 tar xzf "$TMP/site.tar.gz" -C "$WEB" --strip-components=1
 chown -R root:root "$WEB"
@@ -49,6 +49,12 @@ for a in remote capture archive boot rootcheck; do
   get "$G/Laurzya-$a-releases/main/laurzya-${a}_latest_amd64.deb" "laurzya-${a}_latest_amd64.deb"
 done
 get "$G/laurzya-drive-releases/main/laurzya-drive_latest_amd64.deb" laurzya-drive_latest_amd64.deb
+for a in remote capture boot rootcheck drive; do
+  get "$B/rpm/laurzya-$a-latest.x86_64.rpm" "laurzya-$a-latest.x86_64.rpm"
+done
+for a in remote boot; do
+  get "$G/Laurzya-$a-releases/main/laurzya-${a}_latest_x64-setup.exe" "laurzya-${a}_latest_x64-setup.exe"
+done
 get "https://github.com/Laurzya/Laurzya-mail-releases/releases/download/v0.16.1/Laurzya.Mail_0.16.1_amd64.deb" laurzya-mail_latest_amd64.deb
 get "https://github.com/Laurzya/Laurzya-mail-releases/releases/download/v0.16.1/Laurzya.Mail_0.16.1_x64-setup.exe" laurzya-mail_latest_x64-setup.exe
 get "$G/Laurzya-capture-releases/main/2.4.0/Laurzya-Capture_2.4.0_x64-setup.exe" laurzya-capture_latest_x64-setup.exe
